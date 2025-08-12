@@ -1,0 +1,511 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style/stylegustos.css">
+    <link rel="stylesheet" href="../style/stylecuerpgust.css">
+    <title>SEGUN TUS GUSTO</title>
+</head>
+<body>
+
+    <div class="menu">
+        <a href="../index.html">INICIO</a>
+        <a href="../html/Descubre Nicaragua.html">Descubre Nicaragua</a>
+        <a href="#">¿Que te gusta?</a>
+        <a href="../html/Sorpréndeme.html">Sorpréndeme</a>
+    </div>
+
+    <main>
+        <h2 class="titulo">¿Que quieres descubrir hoy?</h2>
+        <div class="botones-gustos"> 
+            <button class="categoria-btn"s
+            onclick="showCategory ('Playa')"><b>Playa</b></button>
+
+            <button class="categoria-btn" onclick="showCategory('Volcanes')"><b>Volcanes</b></button>
+            <button class="categoria-btn" onclick="showCategory('Cultura')"><b>Cultura</b></button>
+            <button class="categoria-btn" onclick="showCategory('Rios y lagunas')"><b>Rios y lagunas</b></button>
+            <button class="categoria-btn" onclick="showCategory('Comida y bebidas')"><b>Comida Y bebidas</b></button>
+        </div>
+
+       
+       <!--este es el carrucel que se ve en la pagina --> 
+      <div class="titulo">
+        <div class="carousel-container">
+  <button class="carousel-btn prev">⟨</button>
+
+  <div class="carousel-track">
+    <div class="card">
+      <img src="../img/playasanjuan1.jpg" alt="Playa">
+      <div class="intro">
+       <h1 class="titulo-seccion slide-Up">Playas</h1>
+       <p class="mensaje-playa slide-Down">Descubri el lado mas relajante y encantador de Nicaragua. <br>
+        tu escape perfecto entre sol, mar y arena.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../img/volcan.jpg" alt="Volcan">
+      <div class="intro">
+        <h1 class="titulo-seccion slide-Up">Volcanes y Montañas</h1>
+        <p class="mensaje-playa slide-Down">Aventurate entre cráteres,sendores y miradores. <br>
+        Caminatas, vistas increibles y pura adrenalina te esperan.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../img/cultura.jpg" alt="Cultura">
+      <div class="intro">
+        <h1>Cultura</h1>
+        <p>Tradiciones, sabores y musica que nos definen. <br>
+        Vivi Nicaragua con todos los sentidos.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../img/rio.jpg" alt="Ríos">
+      <div class="intro">
+        <h1>Ríos y lagunas</h1>
+        <p>Refrescate entre aguas cristalinas y paisajes únicos. <br>
+        Navega, nadá y relajate en plena naturaleza.</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="../img/comida.jpg" alt="Comida">
+      <div class="intro">
+        <h1>Comida</h1>
+        <p>Sabores que conquisten desde el primer bocado, <br>
+        Pruebala y descubre el alma de nuestra tierra.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-btn next">⟩</button>
+</div> 
+
+
+        <!-- Carruseles filtrados -->
+<div id="carruseles-categorias">
+
+  <div class="carousel-container" id="Playa" style="display: none;">
+    <button class="carousel-btn prev">⟨</button>
+    <div class="carousel-track">
+      <div class="card">
+        <img src="../img/playasanjuan1.jpg" alt="Playa">
+        <div class="intro">
+          <h1>San Juan del sur-Rivas</h1>
+          <p>Destino popular del pacifico sur. Ideal para surf, atardeceres
+            y vida nocturna frente al mar.</p>
+        </div>
+      </div>
+      <!-- Puedes agregar más imágenes de Playa -->
+        <div class="card">
+        <img src="../img/playa2.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Poneloya-León</h1>
+          <p>Olas rebeldes, espectaculo de atardeceres y caballos en la orilla.
+            Sin duda desearas volver a esta hermosa playa.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/playa3.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Isla del Maiz-Caribe Sur </h1>
+          <p>Aguas turquesa, arena blanca y el hermoso caribe esperándote.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/madera.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Madera-Rivas</h1>
+          <p>Juventud, tablas de surf y un aire bohemio frente al mar,
+            descubre esta hermosa playa.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/playahermosa1.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Hermosa-Rivas</h1>
+          <p>Playa extensa y tranquila, ideal para paseos, surf y disfrutar sin aglomeraciones.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/peñitas.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Peñitas-León</h1>
+          <p>Relajate frente al pacifico,con comida rica y un ambiente tranquilo.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/montelimar.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Montelimar-Managua</h1>
+          <p>Arena clara, brisa suave y el resort mas famoso
+            del país.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/playa guasacate.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Guasacate-Rivas</h1>
+          <p>Olas hermosas, atardeceres vibrantes. Surf sin complicaciones, 
+            esperan tu visita.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/popoyo.jpg" alt="Playa">
+        <div class="intro">
+          <h1>Playa Popoyo-Rivas</h1>
+          <p>Surf de clase mundial y un ambiente libre, fresco y mochilero.</p>
+        </div>
+      </div>   
+
+    </div>
+    <button class="carousel-btn next">⟩</button>
+  </div>
+
+  <div class="carousel-container" id="Volcanes" style="display: none;">
+    <button class="carousel-btn prev">⟨</button>
+    <div class="carousel-track">
+      <div class="card">
+        <img src="../img/volcan.jpg" alt="Volcan">
+        <div class="intro">
+          <h1>Volcan Concepcion-Rivas</h1>
+          <p>Un gigante perfecto en forma de vista.
+            ideal para senderismo y fotos épicas desde las alturas.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/montaña2.jpg" alt="Volcan">
+        <div class="intro">
+          <h1>Volcan Mombacho-Granada</h1>
+          <p>Bosques nubosos, senderos entre orquideas y 
+            miradores con vista al algo. Naturaleza viva en cada paso.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/montaña.jpg" alt="Volcan">
+        <div class="intro">
+          <h1> Volcan Mombacho: Reserva </h1>
+          <p>Área protegida con cráteres, miradores y bosques
+            nubosos. Un paraíso ecológico.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/volcan3.jpg" alt="Volcan">
+        <div class="intro">
+          <h1>Cerro Negro-león</h1>
+          <p>Volcán joven y activo. Subiloentre cenizas y
+            senti la tierra bajo tus pies.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/cerronegrogentenaranja.jpg" alt="Volcan">
+        <div class="intro">
+          <h1>Cerro Negro:Sandborading</h1>
+          <p>¡Adrenalina pura! Deslizate a toda velocidad por
+            sus laderas negras.</p>
+        </div>
+      </div>  
+      <div class="card">
+        <img src="../img/volcanprendido.jpg" alt="Volcan">
+        <div class="intro">
+          <h1>Volcan Masaya</h1>
+          <p>Un cráter activo y humeante. Miralo desde el borde
+            y sentí el poder del fuego.</p>
+        </div>
+      </div> 
+    </div>
+    <button class="carousel-btn next">⟩</button>
+  </div>
+
+  <div class="carousel-container" id="Cultura" style="display: none;">
+    <button class="carousel-btn prev">⟨</button>
+    <div class="carousel-track">
+      <div class="card">
+        <img src="../img/cultura.jpg" alt="Cultura">
+        <div class="intro">  
+          <h1>Baile del Güegüense-Diriamba</h1>
+          <p>Danza y teatro colonial lleno de humor
+            e historia. Patrimonio cultural vivo.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/gigantona.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Gigantona-León</h1>
+          <p>Tradicion callejera colorida con tambores,
+            coplas ye personajes gigantes.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/indios.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Indigenas Monimbo-Masaya</h1>
+          <p>barrio lleno de tradición y resistencia cultural.
+            ideal para conocer el alma del pueblo.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/el toro hueco.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>El toro Huaco-Diriamba</h1>
+          <p>baile tradicional con máscaras coloridas y música
+            de pito y tambor. Representa la lucha del pueblo y se baila
+            en fiestas patronales .</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/el viejo y la vieja.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>El viejo y la vieja-Masaya</h1>
+          <p>danza popular donde una pareja representa la picardia
+            del pueblo. La vieja se burla del viejo, Y juntos animan
+            fiestas y procesiones con humor y tradición.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/artesania.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Artesania-Masaya</h1>
+          <p>Visitá la calle de los artesanos para ver cerámica,
+            cuero, hamacas, y más, todo hecho a mano.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/huellas.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Huellas de acahualinca-Managua</h1>
+          <p>Sitio arqueológico con huellas humanas de más  de 2,000 años.
+            Una conexión directa del pasado indígena.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/museo de folklore.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Museo de Folklore- León</h1>
+          <p>Descubri trajes tipñicos,máscaras marimbas y personajes como el güegüense
+            y la gigantona. Un recorrido lleno de tradición nica.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/marimba.jpg" alt="Cultura">
+        <div class="intro">
+          <h1>Marimba-Granada y masaya</h1>
+          <p>Instrumento tiípico con melodías alegres. Escuchala en parques, ferias
+             o actos culturales.</p>
+        </div>
+      </div>
+
+
+    </div>
+    <button class="carousel-btn next">⟩</button>
+  </div>
+
+  <div class="carousel-container" id="Rios y lagunas" style="display: none;">
+    <button class="carousel-btn prev">⟨</button>
+    <div class="carousel-track">
+      <div class="card"> 
+        <img src="../img/rio.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>Rio coco-Geoparque</h1>
+          <p>El rio mas grande de centroamérica, paisajes increíbles, comunidades indígenas y 
+            una conexión unica con la cultura del norte del pais.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/rio2.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>laguna Bruja-madriz</h1>
+          <p>Pequeña, volcánica con aguas claras. ideal para nadar, kayak o relajarse.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/barquito.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>Río San Juan</h1>
+          <p>Naturaleza, historia colonial y fauna exótica. Paseos en barco entre selva y fortaleza.</p>
+        </div>
+      </div>
+        <div class="card">
+        <img src="../img/lago cosibolka.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>lago cozibolca-lago de Nicaragua</h1>
+          <p>El lago más grande de centroamérica. Islas, tiburones de agua dulce y vistas épicas.</p>
+        </div>
+      </div>
+        <div class="card">
+        <img src="../img/laguana apoyeque.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>Laguna Apoyeque-Managua</h1>
+          <p>Oculta en un crater volcánico, Silencio, vistas y naturaleza a minutos
+            de la ciudad.</p>
+        </div>
+      </div>
+        <div class="card">
+        <img src="../img/laguna de apoyo.jpg" alt="Ríos">
+        <div class="intro">
+          <h1>Laguna de Apoyo-Granada</h1>
+          <p>Dentro de un cráter volcánico con aguas claras. naturaleza a minutos de la ciudad.</p>
+        </div>
+      </div> 
+    
+    </div>
+    <button class="carousel-btn next">⟩</button>
+  </div>
+
+  <div class="carousel-container" id="Comida y bebidas" style="display: none;">
+    <button class="carousel-btn prev">⟨</button>
+    <div class="carousel-track">
+      <div class="card">
+        <img src="../img/comida.jpg" alt="Comida y bebidas">
+        <div class="intro">
+          <h1>Mariscos-En playas</h1>
+          <p>Pescado frito, camarones, o sopa marienera, todo recien salido del mar.
+            perfectos para disfrutar frente a la brisa en un descanso o comedor tiípico.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/nacatamal.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Nacatamal</h1>
+          <p>Un tamal grande relleno de de carne, arroz y vegetales.
+            ¡Perfecto para un desayuno de Domingo!.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/baho.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Baho</h1>
+          <p>Carne, plátanos y yuca cocinandose al vapor. 
+            Se sirve caliente, envuelto en tradición.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/chanchoconyuka.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Chancho con Yuka</h1>
+          <p>Cerdo sazonado con yuca y ensalada. Un plato callejero lleno de sabor nica.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/quesillo.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Quesillo</h1>
+          <p>Tortilla, queso fundido, crema y cebolla.
+            ¡Una delicia que probás en carretera! .</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/vigoron.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Vigoron</h1>
+          <p>Yuca cocida, chicharrón y ensalada en hoja de plátano. 
+            ¡ideal para comerr en los parques!.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/indioviejo.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Indio viejo</h1>
+          <p>Guiso espeso con carne, maíz y tomate, sabor
+            ancestral en cada cucharada .</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/maiz.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Delicias de Maiz</h1>
+          <p>Panecillos y dulces hechos a base de maíz.
+            perfectos con café por la tarde.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="../img/cacao.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>cacao</h1>
+          <p>Bebida fría, espesa y dulce de cacao con arroz.
+            ¡refrescante y tradicional!.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/gallopinto.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>GalloPinto</h1>
+          <p>Desayuno clásico nica con arroz y frijoles.
+            ¡Inefable en cualquier mesa local!</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/rondon.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Rondón</h1>
+          <p>Sopa cariberña con leche de coco, marisco y tubérculos.
+            ¡Un manjar tipíco de la costa Caribe!.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/pinol.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Pinol</h1>
+          <p>Maiz tostada molido que se toma con agua.
+            Energía ancestral en forma de bebida.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/la bebida amrilla.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Atol de Maiz</h1>
+          <p>Es una bebida deliciosa hecha a base de elote,canela y azúcar.
+            Será exquisito para tu paladar.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/chicha de maiz.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Chicha de Maiz</h1>
+          <p>Rrefrescante bebida de maíz fermentando, con sabor dulce y tradición indígena.
+            ideal para probar en ferias o mercados.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/tiste.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Tiste</h1>
+          <p>Mezcla de maíz y cacao, servida en guacal.
+            ¡Una bebida que conecta con lo indigena!.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/dulcedeleche.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Dulce de leche</h1>
+          <p>Caramelo suave y cremoso. Dulzura tradicional para cerrar con broche de oro .</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/postredeguaro.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>la sopa borracha</h1>
+          <p>Postre empapado en ron y miel.
+            ¡Solo para los máas empalagosos!.</p>
+        </div>
+      </div>
+       <div class="card">
+        <img src="../img/buñuelos.jpg" alt="Comida y bebidas">
+        <div class="intro"> 
+          <h1>Buñuelo</h1>
+          <p>Bolitas de Yuca con queso fritas con miel. Crujientes, dulces
+            y muy Nicas.</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-btn next">⟩</button>
+  </div>
+</div>
+<button id="volver" onclick="volverTodo()" style="display: none;">Volver</button>
+
+
+    </div>
+    </main>
+    <script src="../Script/gustos.js"></script>
+
+</body>
+</html>
